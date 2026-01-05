@@ -2,8 +2,22 @@
 **This is a collection of Resources for the FCSS Group Project, ordered by topic.**
 
 ## Social Media Research
+* [The Evolution of Social Media](https://misq.umn.edu/misq/article/49/4/ix/3743/Guest-EditorialThe-Evolution-of-Social-Media) -> Follow up of:
+* [What’s Different About Social Media Networks? A Framework and Research Agenda](https://www.jstor.org/stable/26554878?seq=3)
+
+### Facebook
 * [Social Structure of Facebook Networks](https://arxiv.org/pdf/1102.2166)
+### Twitter, Bluesky, Threads
 * [What is Twitter, a Social Network or a News Media?](https://snap.stanford.edu/class/cs224w-readings/kwak10twitter.pdf)
+* [Bluesky: Network Topology, Polarization, and Algorithmic Curation](https://arxiv.org/abs/2405.17571)
+* [The Emergence of Threads: The Birth of a New Social Network](https://arxiv.org/abs/2406.19277)
+
+### Pinterest
+* [Like, Comment, Repin: User Interaction on Pinterest](https://arxiv.org/pdf/1405.1752)
+* [Analysis of the Pinterest Dataset Over Time: Prediction of New Linkages in the Graph](https://snap.stanford.edu/class/cs224w-2017/projects/cs224w-70-final.pdf)
+
+
+
 ## "Fringe Social Media/Networks"
 * [Cold Hard E-Cash: Friends and Vendors in the Venmo Digital Payments System](https://ojs.aaai.org/index.php/ICWSM/article/download/14873/14723)
 * [text](url)
