@@ -3,7 +3,7 @@
 
 ## Social Media Research
 * [Social Structure of Facebook Networks](https://arxiv.org/pdf/1102.2166)
-* 
+* [What is Twitter, a Social Network or a News Media?](https://snap.stanford.edu/class/cs224w-readings/kwak10twitter.pdf)
 ## "Fringe Social Media/Networks"
 * [Cold Hard E-Cash: Friends and Vendors in the Venmo Digital Payments System](https://ojs.aaai.org/index.php/ICWSM/article/download/14873/14723)
 * [text](url)
@@ -14,7 +14,7 @@
 * -> [NetworkRepository](https://networkrepository.com/index.php), [Social Networks](https://networkrepository.com/soc.php) (See the Global Network Statistics, baseline measures we could use to orient)
 * [Koblenz Network Collection](http://konect.cc/) -> zb [Slashdot Zoo](http://konect.cc/networks/slashdot-zoo/)
 * (Stanford Network Analysis Project)[https://snap.stanford.edu/data/#socnets]
-* [What is Twitter, a Social Network or a News Media?](https://snap.stanford.edu/class/cs224w-readings/kwak10twitter.pdf)
+
 * [Network Science Book, Small Worlds](https://networksciencebook.com/chapter/3#small-worlds)
 
 * [text](https://en.wikipedia.org/wiki/Small-world_network#:~:text=networks,-%5Bedit)
