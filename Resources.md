@@ -2,8 +2,7 @@
 **This is a collection of Resources for the FCSS Group Project, ordered by topic.**
 
 ## Social Media Research
-* [The Evolution of Social Media](https://misq.umn.edu/misq/article/49/4/ix/3743/Guest-EditorialThe-Evolution-of-Social-Media) -> Follow up of:
-* [What’s Different About Social Media Networks? A Framework and Research Agenda](https://www.jstor.org/stable/26554878?seq=3)
+* [The Evolution of Social Media](https://misq.umn.edu/misq/article/49/4/ix/3743/Guest-EditorialThe-Evolution-of-Social-Media) -> Follow up of: [What’s Different About Social Media Networks? A Framework and Research Agenda](https://www.jstor.org/stable/26554878?seq=3)
 
 ### Facebook
 * [Social Structure of Facebook Networks](https://arxiv.org/pdf/1102.2166)
