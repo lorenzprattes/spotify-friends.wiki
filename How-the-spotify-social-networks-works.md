@@ -6,4 +6,4 @@ Spotify's social features can be regarded as an afterthought in the Spotify feat
 For some reason Spotify clearly separates User accounts and Artists accounts. Both can be followed by users, and both appear in the "Following" tab, but in a clear order: Artists first, and regular users second. Therefore i suspect that Artists accounts on Spotify are different to users accounts.
 ## How can we scrape it
 We try to adhere to the principle of only scraping publicly available, login free content.
-Publicly reachable without a login is only one part of the Social Network, namely the followers tab. This is practical in the sense that we do not have to concern ourselves with distinguishing between artists and users. There is also no sign that artists can follow users with their accounts.
+Publicly reachable without a login is only one part of the Social Network, namely the followers tab. This is practical in the sense that we do not have to concern ourselves with distinguishing between artists and users. There is also no sign that artists can follow users with their accounts. We use this to snowball the network from a known user.
