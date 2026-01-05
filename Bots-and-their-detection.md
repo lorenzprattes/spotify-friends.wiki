@@ -1,0 +1,1 @@
+It is evident that our social graphs are littered with bots, that presumably work in a similar way to our scraper, in that they snowball through user graphs. some of them have < 100k users they follow. Why do they exist? What use is a bot on Spotify, when most of these dont even have vastly followed playlists or any other meaningful influence?
