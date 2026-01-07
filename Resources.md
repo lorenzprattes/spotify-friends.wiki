@@ -34,6 +34,9 @@
 
 * [The Ubiquity of Small-World Networks](https://pmc.ncbi.nlm.nih.gov/articles/PMC3604768) -> How do we actually measure if we have a small world 
 
+* [Networks, Dynamics, and the Small-World Phenomenon](https://www.journals.uchicago.edu/doi/pdf/10.1086/210318)
+
 
 ## Papers about Spotify
 * [Social streaming? Navigating music as personal and social](https://journals.sagepub.com/doi/full/10.1177/1354856516673298?casa_token=ZMDU1zq_UskAAAAA%3AszkwWboeHc3bXRPJ2NC98ELsoLqem7lHV2_AY2NF2c7QmQ69e9T7ruEe-Cu6NoPvOodMUZjwB3Jd)
+* [Analysis of a Spotify collaboration network for small-world properties](https://arxiv.org/pdf/2503.09526)
