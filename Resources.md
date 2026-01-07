@@ -40,3 +40,5 @@
 ## Papers about Spotify
 * [Social streaming? Navigating music as personal and social](https://journals.sagepub.com/doi/full/10.1177/1354856516673298?casa_token=ZMDU1zq_UskAAAAA%3AszkwWboeHc3bXRPJ2NC98ELsoLqem7lHV2_AY2NF2c7QmQ69e9T7ruEe-Cu6NoPvOodMUZjwB3Jd)
 * [Analysis of a Spotify collaboration network for small-world properties](https://arxiv.org/pdf/2503.09526)
+* [My friends also prefer diverse music: homophily and link prediction
+with user preferences for mainstream, novelty, and diversity in music](https://dl.acm.org/doi/pdf/10.1145/3487351.3492706) -> Not about Spotify specifically, also not about small-world properties BUT maybe still interesting and co-authored by Elisabeth Lex, which is cool
