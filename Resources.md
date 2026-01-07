@@ -1,5 +1,5 @@
 # Resources
-**This is a collection of Resources for the FCSS Group Project, ordered by topic.**
+**This is a collection of Resources for the FCSS Group Project, sorted by topic.**
 
 ## Social Media Research
 * [The Evolution of Social Media](https://misq.umn.edu/misq/article/49/4/ix/3743/Guest-EditorialThe-Evolution-of-Social-Media) -> Follow up of: [What’s Different About Social Media Networks? A Framework and Research Agenda](https://www.jstor.org/stable/26554878?seq=3)
@@ -26,7 +26,7 @@
 * [NetworkRepository: An Interactive Data Repository with Multi-scale Visual Analytics](https://arxiv.org/abs/1410.3560)
 * -> [NetworkRepository](https://networkrepository.com/index.php), [Social Networks](https://networkrepository.com/soc.php) (See the Global Network Statistics, baseline measures we could use to orient)
 * [Koblenz Network Collection](http://konect.cc/) -> zb [Slashdot Zoo](http://konect.cc/networks/slashdot-zoo/)
-* (Stanford Network Analysis Project)[https://snap.stanford.edu/data/#socnets]
+* [Stanford Network Analysis Project](https://snap.stanford.edu/data/#socnets)
 
 * [Network Science Book, Small Worlds](https://networksciencebook.com/chapter/3#small-worlds)
 
