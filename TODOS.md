@@ -13,7 +13,7 @@
 
 
 # Data
-- two different imports with different number of nodes? --(Lorenz)__
+- two different imports with different number of nodes? __(Lorenz)__
 - Assess quality (look at scraping method, sampling etc)
 - Should we exclude people with 0 followers (because we cannot differentiate between zero followers and hidden)
 - 
