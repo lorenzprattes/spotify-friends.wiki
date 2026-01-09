@@ -26,6 +26,7 @@
 - How can we visualize the network in a attainable way?
 - What other things can we visualize? -> see comparison
 - Start with poster
+- For Visualisation of Networks (https://cytoscape.org)
 
 
 # Comparison
