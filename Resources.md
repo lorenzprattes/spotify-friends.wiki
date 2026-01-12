@@ -21,7 +21,7 @@
 * [Cold Hard E-Cash: Friends and Vendors in the Venmo Digital Payments System](https://ojs.aaai.org/index.php/ICWSM/article/download/14873/14723)
 * [text](url)
 
-## Network Analysis/Small Worlds
+## Network Analysis/Small Worlds/Scale Freeness
 
 * [NetworkRepository: An Interactive Data Repository with Multi-scale Visual Analytics](https://arxiv.org/abs/1410.3560)
 * -> [NetworkRepository](https://networkrepository.com/index.php), [Social Networks](https://networkrepository.com/soc.php) (See the Global Network Statistics, baseline measures we could use to orient)
@@ -36,6 +36,7 @@
 
 * [Networks, Dynamics, and the Small-World Phenomenon](https://www.journals.uchicago.edu/doi/pdf/10.1086/210318)
 
+* [Scale-free networks are rare](https://arxiv.org/abs/1801.03400)
 
 ## Papers about Spotify
 * [Social streaming? Navigating music as personal and social](https://journals.sagepub.com/doi/full/10.1177/1354856516673298?casa_token=ZMDU1zq_UskAAAAA%3AszkwWboeHc3bXRPJ2NC98ELsoLqem7lHV2_AY2NF2c7QmQ69e9T7ruEe-Cu6NoPvOodMUZjwB3Jd)
