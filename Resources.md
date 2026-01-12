@@ -36,7 +36,7 @@
 
 * [Networks, Dynamics, and the Small-World Phenomenon](https://www.journals.uchicago.edu/doi/pdf/10.1086/210318)
 
-* [Scale-free networks are rare](https://arxiv.org/abs/1801.03400)
+* [Scale-free networks are rare](https://www.nature.com/articles/s41467-019-08746-5)
 
 ## Papers about Spotify
 * [Social streaming? Navigating music as personal and social](https://journals.sagepub.com/doi/full/10.1177/1354856516673298?casa_token=ZMDU1zq_UskAAAAA%3AszkwWboeHc3bXRPJ2NC98ELsoLqem7lHV2_AY2NF2c7QmQ69e9T7ruEe-Cu6NoPvOodMUZjwB3Jd)
